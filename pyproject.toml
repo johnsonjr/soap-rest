@@ -1,0 +1,22 @@
+[project]
+name = "fastapi-mvp-sample"
+version = "0.1.0"
+description = "Sample FastAPI MVP project for exploring common MVP concepts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "pydantic-settings>=2.4,<3.0",
+    "uvicorn[standard]>=0.30,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27,<1.0",
+    "pytest>=8.3,<9.0",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]
+testpaths = ["tests"]

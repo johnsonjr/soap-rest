@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0"
+    />
+    <title>FastAPI MVP Sample Docs</title>
+    <meta
+      name="description"
+      content="Docsify-style documentation for the FastAPI MVP sample project."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css"
+    />
+    <link rel="stylesheet" href="./assets/custom.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      window.$docsify = {
+        name: "FastAPI MVP Sample",
+        repo: "",
+        loadSidebar: true,
+        loadNavbar: true,
+        coverpage: true,
+        auto2top: true,
+        maxLevel: 3,
+        subMaxLevel: 2,
+        homepage: "README.md",
+        search: {
+          depth: 3,
+          noData: "No matching docs yet.",
+          placeholder: "Search the docs",
+        },
+      };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+  </body>
+</html>

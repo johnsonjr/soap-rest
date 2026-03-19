@@ -1,0 +1,51 @@
+:root {
+  --theme-color: #0f766e;
+  --base-background-color: #f7f8f4;
+  --base-color: #20313b;
+  --heading-color: #102a43;
+  --sidebar-background: linear-gradient(180deg, #f0efe7 0%, #e3efe8 100%);
+  --sidebar-name-color: #102a43;
+  --sidebar-nav-link-color--active: #0f766e;
+  --sidebar-nav-link-border-color--active: #0f766e;
+  --code-theme-background: #102a43;
+  --code-inline-background: rgba(15, 118, 110, 0.08);
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(15, 118, 110, 0.08), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(234, 179, 8, 0.08), transparent 25%),
+    var(--base-background-color);
+}
+
+.cover {
+  background:
+    linear-gradient(135deg, rgba(240, 239, 231, 0.95), rgba(220, 236, 228, 0.92)),
+    linear-gradient(45deg, rgba(15, 118, 110, 0.08), rgba(16, 42, 67, 0.08));
+}
+
+.cover .mask {
+  background: transparent;
+}
+
+.cover h1 {
+  color: #102a43;
+  letter-spacing: 0.03em;
+}
+
+.cover p {
+  color: #2b4a5a;
+}
+
+.sidebar {
+  background: var(--sidebar-background);
+}
+
+.markdown-section a,
+.sidebar-nav a {
+  font-weight: 600;
+}
+
+.markdown-section code {
+  border-radius: 0.35rem;
+}
